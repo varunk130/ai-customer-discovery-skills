@@ -7,9 +7,9 @@ front-matter and instructions, and returns a typed in-memory representation.
 from __future__ import annotations
 
 import re
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Iterable, Iterator
 
 import yaml
 
