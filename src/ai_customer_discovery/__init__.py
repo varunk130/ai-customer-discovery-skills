@@ -8,5 +8,5 @@ Python applications (not just AI coding agents).
 from .loader import Skill, SkillLibrary, load_skills
 from .runner import SkillRunner
 
-__all__ = ["Skill", "SkillLibrary", "load_skills", "SkillRunner"]
+__all__ = ["Skill", "SkillLibrary", "SkillRunner", "load_skills"]
 __version__ = "0.1.0"
