@@ -127,7 +127,7 @@ Part of a portfolio of AI agent and skill libraries for product, GTM, and decisi
 - [ai-gtm-skill-library](https://github.com/varunk130/ai-gtm-skill-library) — 37 opinionated GTM skills across the full discover → renew lifecycle
 - [ai-marketing-claude-skills](https://github.com/varunk130/ai-marketing-claude-skills) — 13 marketing-ops skills with scoring algorithms and statistical frameworks
 - [ai-marketing-os](https://github.com/varunk130/ai-marketing-os) — Run a marketing org as an orchestrated AI team: 9 agents, 12 expert skills, end-to-end missions that ship real artifacts
-- [ai-ecosystem-partnerships](https://github.com/varunk130/ai-ecosystem-partnerships) — 21 partnership skills from strategy to renewal, and a live demo of two agents negotiating a partner deal
+- [ai-ecosystem-partnerships](https://github.com/varunk130/ai-ecosystem-partnerships) — 27 partnership skills from strategy to renewal, and a live demo of one partner deal from first need to renewal
 
 **UX & design**
 
